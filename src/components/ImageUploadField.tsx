@@ -1,55 +1,56 @@
 import { useRef, useState } from 'react';
 import { CheckCircle2, ImagePlus, Link2, RotateCcw, Upload } from 'lucide-react';
 import { SmartImage } from './SmartImage';
+import { APP_IMAGES } from '../assets/images';
 
 export const STUDIO_PRESET_IMAGES = [
   {
     label: 'Belgian Truffle',
-    url: '/src/assets/images/cake_belgian_truffle_1796808873786.jpg',
+    url: APP_IMAGES.cakeBelgianTruffle,
   },
   {
     label: 'Red Velvet',
-    url: '/src/assets/images/cake_red_velvet_1796808875584.jpg',
+    url: APP_IMAGES.cakeRedVelvet,
   },
   {
     label: 'Black Forest',
-    url: '/src/assets/images/cake_black_forest_1796812298054.jpg',
+    url: APP_IMAGES.cakeBlackForest,
   },
   {
     label: 'Mango Cream',
-    url: '/src/assets/images/cake_fresh_mango_1796812301401.jpg',
+    url: APP_IMAGES.cakeFreshMango,
   },
   {
     label: 'Pastries Trio',
-    url: '/src/assets/images/pastry_assorted_slices_1796819446279.jpg',
+    url: APP_IMAGES.pastryAssortedSlices,
   },
   {
     label: 'Donuts & Croissant',
-    url: '/src/assets/images/bakery_croissants_donuts_1796819448161.jpg',
+    url: APP_IMAGES.bakeryCroissantsDonuts,
   },
   {
     label: 'Cupcake Box',
-    url: '/src/assets/images/cupcakes_gourmet_box_1796812297606.jpg',
+    url: APP_IMAGES.cupcakesGourmetBox,
   },
   {
     label: 'Walnut Brownies',
-    url: '/src/assets/images/brownies_fudge_walnut_1796812299009.jpg',
+    url: APP_IMAGES.browniesFudgeWalnut,
   },
   {
     label: 'Praline Box',
-    url: '/src/assets/images/chocolates_praline_hamper_1796812298138.jpg',
+    url: APP_IMAGES.chocolatesPralineHamper,
   },
   {
     label: 'Party Caps',
-    url: '/src/assets/images/party_birthday_caps_hats_1796819446736.jpg',
+    url: APP_IMAGES.partyBirthdayCapsHats,
   },
   {
     label: 'Candles & Sparklers',
-    url: '/src/assets/images/party_candles_sparklers_1796819446214.jpg',
+    url: APP_IMAGES.partyCandlesSparklers,
   },
   {
     label: 'Decor Banner Kit',
-    url: '/src/assets/images/party_decor_balloons_banner_1796819448902.jpg',
+    url: APP_IMAGES.partyDecorBalloonsBanner,
   },
 ];
 

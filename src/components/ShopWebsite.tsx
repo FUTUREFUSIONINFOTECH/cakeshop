@@ -51,6 +51,8 @@ interface ShopWebsiteProps {
   onUpdateProductAvailability: (productId: string, availability: ProductAvailability) => void;
   onAdjustProductStock: (productId: string, delta: number) => void;
   onRestockRawMaterial: (materialId: string, addQty: number) => void;
+  onAddRawMaterial: (material: RawMaterialItem) => void;
+  onAdjustRawMaterialStock: (materialId: string, delta: number) => void;
   onAdvanceOrderStatus?: (orderNumber: string, nextStatus: OrderLifecycleStatus) => void;
   onRejectOrder?: (orderNumber: string, reason: string) => void;
   onUpdateCustomerProfile: (updated: CustomerProfile) => void;
@@ -73,6 +75,8 @@ export function ShopWebsite({
   onUpdateProductAvailability,
   onAdjustProductStock,
   onRestockRawMaterial,
+  onAddRawMaterial,
+  onAdjustRawMaterialStock,
   onAdvanceOrderStatus,
   onRejectOrder,
   onUpdateCustomerProfile,
@@ -316,9 +320,10 @@ export function ShopWebsite({
               products={products}
               rawMaterials={rawMaterials}
               contained
-              onAddProduct={onAddProduct}
+              onAddRawMaterial={onAddRawMaterial}
               onAdjustProductStock={onAdjustProductStock}
               onRestockRawMaterial={onRestockRawMaterial}
+              onAdjustRawMaterialStock={onAdjustRawMaterialStock}
             />
           )}
 

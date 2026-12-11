@@ -56,6 +56,8 @@ interface ShopMobileAppProps {
   onAddProduct: (product: CatalogProduct) => void;
   onAdjustProductStock: (productId: string, delta: number) => void;
   onRestockRawMaterial: (materialId: string, addQty: number) => void;
+  onAddRawMaterial?: (material: RawMaterialItem) => void;
+  onAdjustRawMaterialStock?: (materialId: string, delta: number) => void;
   onAdvanceOrderStatus: (orderNumber: string, nextStatus: OrderLifecycleStatus) => void;
   onRejectOrder?: (orderNumber: string, reason: string) => void;
   onUpdateShopProfile?: (updated: ShopOwnerProfile) => void;
@@ -99,6 +101,8 @@ export function ShopMobileApp({
   onAddProduct,
   onAdjustProductStock,
   onRestockRawMaterial,
+  onAddRawMaterial,
+  onAdjustRawMaterialStock,
   onAdvanceOrderStatus,
   onRejectOrder,
   onUpdateShopProfile,
@@ -129,6 +133,14 @@ export function ShopMobileApp({
   const [newStock, setNewStock] = useState('10');
   const [newImage, setNewImage] = useState(STUDIO_PRESET_IMAGES[0].url);
   const [trackingOrderNum, setTrackingOrderNum] = useState<string | null>(null);
+
+  // Mobile Add Raw Material Modal
+  const [showAddRawMaterial, setShowAddRawMaterial] = useState(false);
+  const [mRawName, setMRawName] = useState('');
+  const [mRawUnit, setMRawUnit] = useState('kg');
+  const [mRawSupplier, setMRawSupplier] = useState('');
+  const [mRawStock, setMRawStock] = useState('15');
+  const [mRawMin, setMRawMin] = useState('6');
 
   // Mobile Admin Staff Form
   const [showMobileStaffForm, setShowMobileStaffForm] = useState(false);
@@ -294,6 +306,31 @@ export function ShopMobileApp({
     setNewName('');
     setNewFlavour('');
     setNewImage(STUDIO_PRESET_IMAGES[0].url);
+  };
+
+  const handleMobileAddRawMaterial = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!mRawName.trim() || !onAddRawMaterial) return;
+    const todayLabel = new Date().toLocaleDateString('en-GB', {
+      day: '2-digit',
+      month: 'short',
+      year: 'numeric',
+    });
+    const created: RawMaterialItem = {
+      id: `RAW-${Date.now().toString().slice(-4)}`,
+      name: mRawName.trim(),
+      unit: mRawUnit,
+      currentStock: Math.max(0, Number(mRawStock) || 0),
+      minThreshold: Math.max(1, Number(mRawMin) || 5),
+      supplier: mRawSupplier.trim() || 'Wholesale Supplier',
+      lastRestocked: todayLabel,
+    };
+    onAddRawMaterial(created);
+    setShowAddRawMaterial(false);
+    setMRawName('');
+    setMRawSupplier('');
+    setMRawStock('15');
+    setMRawMin('6');
   };
 
   const handleMobileSaveStaff = (e: React.FormEvent) => {
@@ -622,16 +659,27 @@ export function ShopMobileApp({
           <div className="space-y-3.5">
             <div className="flex items-center justify-between gap-2">
               <h2 className="text-base font-semibold text-[var(--t-text)]">
-                Catalog & Inventory
+                {catalogMode === 'raw' ? 'Raw Materials' : 'Catalog & Stock'}
               </h2>
-              <button
-                type="button"
-                onClick={() => setShowAddProduct(true)}
-                className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-[11px] font-semibold bg-[var(--t-primary)] text-[var(--t-primary-text)] cursor-pointer"
-              >
-                <Plus className="w-3 h-3" />
-                <span>Add Product</span>
-              </button>
+              {catalogMode === 'raw' && onAddRawMaterial ? (
+                <button
+                  type="button"
+                  onClick={() => setShowAddRawMaterial(true)}
+                  className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-[11px] font-semibold bg-[var(--t-primary)] text-[var(--t-primary-text)] cursor-pointer"
+                >
+                  <Plus className="w-3 h-3" />
+                  <span>Add Raw Material</span>
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => setShowAddProduct(true)}
+                  className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-[11px] font-semibold bg-[var(--t-primary)] text-[var(--t-primary-text)] cursor-pointer"
+                >
+                  <Plus className="w-3 h-3" />
+                  <span>Add Product</span>
+                </button>
+              )}
             </div>
 
             <div className="grid grid-cols-3 gap-1 p-1 bg-[var(--t-subtle)] rounded-lg border border-[var(--t-border)] text-[11px]">
@@ -662,27 +710,59 @@ export function ShopMobileApp({
                 {rawMaterials.map((mat) => (
                   <div
                     key={mat.id}
-                    className="bg-[var(--t-card)] border border-[var(--t-border)] rounded-xl p-3 flex items-center justify-between gap-2"
+                    className="bg-[var(--t-card)] border border-[var(--t-border)] rounded-xl p-3 space-y-2"
                   >
-                    <div className="min-w-0">
-                      <div className="text-xs font-semibold text-[var(--t-text)] truncate">
-                        {mat.name}
+                    <div className="flex items-start justify-between gap-2">
+                      <div className="min-w-0">
+                        <div className="text-xs font-semibold text-[var(--t-text)] truncate">
+                          {mat.name}
+                        </div>
+                        <div className="text-[10px] text-[var(--t-muted)] truncate">
+                          Supplier: {mat.supplier}
+                        </div>
                       </div>
-                      <div
-                        className={`text-[11px] font-mono ${
-                          mat.currentStock <= mat.minThreshold ? 'text-rose-600 font-semibold' : 'text-[var(--t-muted)]'
+                      <span
+                        className={`text-[11px] font-mono shrink-0 ${
+                          mat.currentStock <= mat.minThreshold
+                            ? 'text-rose-600 font-semibold'
+                            : 'text-emerald-600'
                         }`}
                       >
-                        {mat.currentStock} {mat.unit} (Min {mat.minThreshold})
+                        {mat.currentStock} {mat.unit}
+                      </span>
+                    </div>
+                    <div className="flex items-center justify-between gap-2 pt-1 border-t border-[var(--t-border)]">
+                      <span className="text-[10px] font-mono text-[var(--t-muted)]">
+                        Min {mat.minThreshold} {mat.unit}
+                      </span>
+                      <div className="inline-flex items-center gap-1">
+                        {onAdjustRawMaterialStock && (
+                          <>
+                            <button
+                              type="button"
+                              onClick={() => onAdjustRawMaterialStock(mat.id, -1)}
+                              className="px-2 py-1 rounded border border-[var(--t-border)] text-[11px] text-[var(--t-text)] cursor-pointer"
+                            >
+                              -1
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() => onAdjustRawMaterialStock(mat.id, 1)}
+                              className="px-2 py-1 rounded border border-[var(--t-border)] text-[11px] text-[var(--t-text)] cursor-pointer"
+                            >
+                              +1
+                            </button>
+                          </>
+                        )}
+                        <button
+                          type="button"
+                          onClick={() => onRestockRawMaterial(mat.id, 10)}
+                          className="px-2.5 py-1 rounded-md text-[11px] font-medium bg-[var(--t-primary)] text-[var(--t-primary-text)] shrink-0 cursor-pointer"
+                        >
+                          +10 {mat.unit}
+                        </button>
                       </div>
                     </div>
-                    <button
-                      type="button"
-                      onClick={() => onRestockRawMaterial(mat.id, 10)}
-                      className="px-2.5 py-1.5 rounded-md text-[11px] font-medium bg-[var(--t-primary)] text-[var(--t-primary-text)] shrink-0 cursor-pointer"
-                    >
-                      +10 {mat.unit}
-                    </button>
                   </div>
                 ))}
               </div>
@@ -1275,6 +1355,88 @@ export function ShopMobileApp({
               className="w-full py-2.5 rounded-lg text-xs font-semibold bg-[var(--t-primary)] text-[var(--t-primary-text)] cursor-pointer"
             >
               Publish Product
+            </button>
+          </form>
+        </div>
+      )}
+
+      {/* Add Raw Material Sheet inside Shopkeeper Phone */}
+      {showAddRawMaterial && onAddRawMaterial && (
+        <div className="absolute inset-0 z-30 bg-black/50 flex items-end">
+          <form
+            onSubmit={handleMobileAddRawMaterial}
+            className="w-full max-h-[88%] overflow-y-auto bg-[var(--t-card)] border-t border-[var(--t-border)] rounded-t-2xl p-4 space-y-3 text-xs"
+          >
+            <div className="flex items-center justify-between">
+              <span className="text-sm font-semibold text-[var(--t-text)]">Add Raw Material</span>
+              <button
+                type="button"
+                onClick={() => setShowAddRawMaterial(false)}
+                className="p-1 text-[var(--t-muted)] cursor-pointer"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            <input
+              type="text"
+              required
+              value={mRawName}
+              onChange={(e) => setMRawName(e.target.value)}
+              placeholder="Raw Material Name (e.g. Almond Flour) *"
+              className="w-full px-3 py-2 rounded-lg border border-[var(--t-border)] bg-[var(--t-bg)] text-[var(--t-text)]"
+            />
+
+            <div className="grid grid-cols-2 gap-2">
+              <input
+                type="text"
+                required
+                value={mRawSupplier}
+                onChange={(e) => setMRawSupplier(e.target.value)}
+                placeholder="Supplier Name *"
+                className="px-3 py-2 rounded-lg border border-[var(--t-border)] bg-[var(--t-bg)] text-[var(--t-text)]"
+              />
+              <select
+                value={mRawUnit}
+                onChange={(e) => setMRawUnit(e.target.value)}
+                className="px-2.5 py-2 rounded-lg border border-[var(--t-border)] bg-[var(--t-bg)] text-[var(--t-text)]"
+              >
+                <option value="kg">kg</option>
+                <option value="g">g</option>
+                <option value="L">L</option>
+                <option value="ml">ml</option>
+                <option value="pcs">pcs</option>
+                <option value="packs">packs</option>
+                <option value="boxes">boxes</option>
+              </select>
+            </div>
+
+            <div className="grid grid-cols-2 gap-2">
+              <input
+                type="number"
+                min={0}
+                required
+                value={mRawStock}
+                onChange={(e) => setMRawStock(e.target.value)}
+                placeholder="Purchased Qty"
+                className="px-3 py-2 font-mono rounded-lg border border-[var(--t-border)] bg-[var(--t-bg)] text-[var(--t-text)]"
+              />
+              <input
+                type="number"
+                min={1}
+                required
+                value={mRawMin}
+                onChange={(e) => setMRawMin(e.target.value)}
+                placeholder="Min Threshold"
+                className="px-3 py-2 font-mono rounded-lg border border-[var(--t-border)] bg-[var(--t-bg)] text-[var(--t-text)]"
+              />
+            </div>
+
+            <button
+              type="submit"
+              className="w-full py-2.5 rounded-lg text-xs font-semibold bg-[var(--t-primary)] text-[var(--t-primary-text)] cursor-pointer"
+            >
+              Save Raw Material
             </button>
           </form>
         </div>

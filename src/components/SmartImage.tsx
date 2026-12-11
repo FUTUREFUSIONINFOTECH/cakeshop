@@ -1,5 +1,6 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { CakeSlice, User } from 'lucide-react';
+import { resolveAssetUrl } from '../assets/images';
 
 interface SmartImageProps {
   src?: string;
@@ -14,9 +15,14 @@ export function SmartImage({
   className = '',
   fallbackType = 'product',
 }: SmartImageProps) {
+  const resolvedSrc = resolveAssetUrl(src);
   const [hasError, setHasError] = useState(false);
 
-  if (!src || hasError) {
+  useEffect(() => {
+    setHasError(false);
+  }, [resolvedSrc]);
+
+  if (!resolvedSrc || hasError) {
     return (
       <div
         role="img"
@@ -34,7 +40,7 @@ export function SmartImage({
 
   return (
     <img
-      src={src}
+      src={resolvedSrc}
       alt={alt}
       referrerPolicy="no-referrer"
       onError={() => setHasError(true)}

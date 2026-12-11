@@ -293,6 +293,29 @@ export default function App() {
     );
   };
 
+  const handleAddRawMaterial = (material: RawMaterialItem) => {
+    setRawMaterials((prev) => [material, ...prev]);
+  };
+
+  const handleAdjustRawMaterialStock = (materialId: string, delta: number) => {
+    const todayLabel = new Date().toLocaleDateString('en-GB', {
+      day: '2-digit',
+      month: 'short',
+      year: 'numeric',
+    });
+    setRawMaterials((prev) =>
+      prev.map((m) =>
+        m.id === materialId
+          ? {
+              ...m,
+              currentStock: Math.max(0, m.currentStock + delta),
+              lastRestocked: delta > 0 ? todayLabel : m.lastRestocked,
+            }
+          : m
+      )
+    );
+  };
+
   const handleAdvanceOrderStatus = (
     orderNumber: string,
     nextStatus: OrderLifecycleStatus
@@ -739,6 +762,8 @@ export default function App() {
                       onUpdateProductAvailability={handleUpdateProductAvailability}
                       onAdjustProductStock={handleAdjustProductStock}
                       onRestockRawMaterial={handleRestockRawMaterial}
+                      onAddRawMaterial={handleAddRawMaterial}
+                      onAdjustRawMaterialStock={handleAdjustRawMaterialStock}
                       onAdvanceOrderStatus={handleAdvanceOrderStatus}
                       onRejectOrder={handleRejectOrder}
                       onUpdateCustomerProfile={setCustomerProfile}
@@ -764,6 +789,8 @@ export default function App() {
                       onAddProduct={handleAddProduct}
                       onAdjustProductStock={handleAdjustProductStock}
                       onRestockRawMaterial={handleRestockRawMaterial}
+                      onAddRawMaterial={handleAddRawMaterial}
+                      onAdjustRawMaterialStock={handleAdjustRawMaterialStock}
                       onAdvanceOrderStatus={handleAdvanceOrderStatus}
                       onRejectOrder={handleRejectOrder}
                       onUpdateShopProfile={setShopProfile}
