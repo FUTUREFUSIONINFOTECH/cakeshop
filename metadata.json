@@ -1,5 +1,5 @@
 {
-  "name": "Cake Shop 360",
+  "name": "Cake Shop",
   "description": "Complete cake shop management web application for sales reports, payment history, order tracking, and shop & customer profile management.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

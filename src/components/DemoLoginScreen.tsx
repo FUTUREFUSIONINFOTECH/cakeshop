@@ -62,7 +62,7 @@ export function DemoLoginScreen({
           </div>
           <div className="min-w-0">
             <div className="text-[11px] font-medium text-[var(--t-muted)] truncate">
-              {shopName} · Cake Shop 360
+              {shopName} · Cake Shop
             </div>
             <h2 className="text-base font-semibold text-[var(--t-text)]">
               {isDelivery

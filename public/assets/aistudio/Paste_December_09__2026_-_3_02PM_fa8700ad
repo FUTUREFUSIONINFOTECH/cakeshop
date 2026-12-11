@@ -1,4 +1,4 @@
-# CAKE SHOP 360
+# Cake Shop
 ## Complete Cake Shop E-Commerce, Online Ordering, Bulk & Group Ordering, Home Delivery and POS Management System
 
 **Document Type:** Software Project Requirement Document (SRS)
@@ -22,7 +22,7 @@
 
 # 1. PROJECT OVERVIEW
 
-Cake Shop 360 is a complete digital business management and e-commerce platform designed for cake shops, bakeries, confectionery stores, and birthday party supply businesses.
+Cake Shop is a complete digital business management and e-commerce platform designed for cake shops, bakeries, confectionery stores, and birthday party supply businesses.
 
 The platform connects customers and cake shop owners through mobile applications and websites.
 
@@ -1954,7 +1954,7 @@ Payment confirmation must be verified on the backend using trusted payment gatew
 
 # 41. PROJECT CONCLUSION
 
-Cake Shop 360 is a comprehensive digital business ecosystem for cake shops, bakeries, confectionery stores, and party supply businesses.
+Cake Shop is a comprehensive digital business ecosystem for cake shops, bakeries, confectionery stores, and party supply businesses.
 
 It provides an integrated platform for customer shopping, shop management, online ordering, advance bookings, bulk purchasing, team ordering, home delivery, store pickup, and physical POS billing.
 

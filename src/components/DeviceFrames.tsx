@@ -161,7 +161,7 @@ export function DesktopMonitorFrame({
             {/* Bottom Monitor Chin + Power Indicator LED */}
             <div className="pt-2.5 px-2 flex items-center justify-between text-[10px] font-mono tracking-widest text-slate-500 select-none">
               <span className="opacity-70">27" STUDIO DISPLAY</span>
-              <span className="font-semibold text-slate-400 tracking-[0.2em]">CAKE SHOP 360</span>
+              <span className="font-semibold text-slate-400 tracking-[0.2em]">Cake Shop</span>
               <span className="inline-flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400/80" />
                 <span className="opacity-70">ON</span>

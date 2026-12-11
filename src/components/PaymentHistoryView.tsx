@@ -209,7 +209,7 @@ export function PaymentHistoryView({
       paidAmount: total,
       remainingBalance: 0,
       status: 'Fully Paid',
-      notes: 'Recorded directly via Cake Shop 360 billing register.',
+      notes: 'Recorded directly via Cake Shop billing register.',
       items: [
         {
           name: newItemName.trim() || 'Signature Cake Order',

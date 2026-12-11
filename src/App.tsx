@@ -488,7 +488,7 @@ export default function App() {
             style={{ backgroundColor: activeTheme.swatch }}
             className="w-2.5 h-6 rounded-full inline-block shrink-0 transition-colors duration-200"
           />
-          <span>Cake Shop 360</span>
+          <span>Cake Shop</span>
         </span>
 
         {/* 5-Tab Frame Selector */}

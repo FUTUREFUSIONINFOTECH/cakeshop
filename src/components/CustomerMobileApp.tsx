@@ -306,7 +306,7 @@ export function CustomerMobileApp({
       <div className="shrink-0 px-4 py-3 bg-[var(--t-card)] border-b border-[var(--t-border)] flex items-center justify-between">
         <div>
           <div className="text-[11px] text-[var(--t-muted)]">{shopProfile.shopName}</div>
-          <div className="font-editorial text-[15px] font-bold text-[var(--t-text)]">Cake Shop 360</div>
+          <div className="font-editorial text-[15px] font-bold text-[var(--t-text)]">Cake Shop</div>
         </div>
         <div className="flex items-center gap-2">
           {onLoginChange && (
