@@ -1,0 +1,366 @@
+import type { CSSProperties } from 'react';
+
+export interface AppTheme {
+  id: string;
+  name: string;
+  family: string;
+  swatch: string;
+  secondarySwatch: string;
+  isDark: boolean;
+  vars: {
+    '--t-primary': string;
+    '--t-primary-hover': string;
+    '--t-primary-soft': string;
+    '--t-primary-text': string;
+    '--t-bg': string;
+    '--t-card': string;
+    '--t-subtle': string;
+    '--t-border': string;
+    '--t-text': string;
+    '--t-text-secondary': string;
+    '--t-muted': string;
+    '--t-chart-1': string;
+    '--t-chart-2': string;
+    '--t-chart-3': string;
+    '--t-success-bg': string;
+    '--t-success-border': string;
+    '--t-success-text': string;
+    '--t-warning-bg': string;
+    '--t-warning-border': string;
+    '--t-warning-text': string;
+    '--t-danger-bg': string;
+    '--t-danger-border': string;
+    '--t-danger-text': string;
+  };
+}
+
+const LIGHT_SEMANTIC = {
+  '--t-success-bg': '#ECFDF5',
+  '--t-success-border': '#A7F3D0',
+  '--t-success-text': '#065F46',
+  '--t-warning-bg': '#FFFBEB',
+  '--t-warning-border': '#FDE68A',
+  '--t-warning-text': '#92400E',
+  '--t-danger-bg': '#FFF1F2',
+  '--t-danger-border': '#FECDD3',
+  '--t-danger-text': '#9F1239',
+};
+
+const DARK_SEMANTIC = {
+  '--t-success-bg': 'rgba(16, 185, 129, 0.14)',
+  '--t-success-border': 'rgba(52, 211, 153, 0.35)',
+  '--t-success-text': '#6EE7B7',
+  '--t-warning-bg': 'rgba(245, 158, 11, 0.14)',
+  '--t-warning-border': 'rgba(251, 191, 36, 0.35)',
+  '--t-warning-text': '#FCD34D',
+  '--t-danger-bg': 'rgba(244, 63, 94, 0.15)',
+  '--t-danger-border': 'rgba(251, 113, 133, 0.35)',
+  '--t-danger-text': '#FDA4AF',
+};
+
+export const APP_THEMES: AppTheme[] = [
+  {
+    id: 'berry-velvet',
+    name: 'Berry Velvet',
+    family: 'Patisserie Signature',
+    swatch: '#9F1239',
+    secondarySwatch: '#F8F9FA',
+    isDark: false,
+    vars: {
+      '--t-primary': '#9F1239',
+      '--t-primary-hover': '#881337',
+      '--t-primary-soft': 'rgba(159, 18, 57, 0.09)',
+      '--t-primary-text': '#FFFFFF',
+      '--t-bg': '#F8F9FB',
+      '--t-card': '#FFFFFF',
+      '--t-subtle': '#F1F5F9',
+      '--t-border': '#E2E8F0',
+      '--t-text': '#0F172A',
+      '--t-text-secondary': '#334155',
+      '--t-muted': '#64748B',
+      '--t-chart-1': '#9F1239',
+      '--t-chart-2': '#1E293B',
+      '--t-chart-3': '#D97706',
+      ...LIGHT_SEMANTIC,
+    },
+  },
+  {
+    id: 'cocoa-espresso',
+    name: 'Cocoa Espresso',
+    family: 'Artisan Roast',
+    swatch: '#7C2D12',
+    secondarySwatch: '#FAF7F5',
+    isDark: false,
+    vars: {
+      '--t-primary': '#7C2D12',
+      '--t-primary-hover': '#5C1F0C',
+      '--t-primary-soft': 'rgba(124, 45, 18, 0.09)',
+      '--t-primary-text': '#FFFFFF',
+      '--t-bg': '#FAF7F5',
+      '--t-card': '#FFFFFF',
+      '--t-subtle': '#F3ECE7',
+      '--t-border': '#E5DDD6',
+      '--t-text': '#1C1917',
+      '--t-text-secondary': '#44403C',
+      '--t-muted': '#78716C',
+      '--t-chart-1': '#7C2D12',
+      '--t-chart-2': '#292524',
+      '--t-chart-3': '#B45309',
+      ...LIGHT_SEMANTIC,
+    },
+  },
+  {
+    id: 'caramel-honey',
+    name: 'Caramel Honey',
+    family: 'Golden Brioche',
+    swatch: '#B45309',
+    secondarySwatch: '#FEFBF6',
+    isDark: false,
+    vars: {
+      '--t-primary': '#B45309',
+      '--t-primary-hover': '#92400E',
+      '--t-primary-soft': 'rgba(180, 83, 9, 0.1)',
+      '--t-primary-text': '#FFFFFF',
+      '--t-bg': '#FCF9F3',
+      '--t-card': '#FFFFFF',
+      '--t-subtle': '#F5EFE3',
+      '--t-border': '#E7DEC9',
+      '--t-text': '#1F1A14',
+      '--t-text-secondary': '#4A4034',
+      '--t-muted': '#7B6D5C',
+      '--t-chart-1': '#B45309',
+      '--t-chart-2': '#1E293B',
+      '--t-chart-3': '#047857',
+      ...LIGHT_SEMANTIC,
+    },
+  },
+  {
+    id: 'emerald-pistachio',
+    name: 'Emerald Pistachio',
+    family: 'Garden Matcha',
+    swatch: '#047857',
+    secondarySwatch: '#F7FAF8',
+    isDark: false,
+    vars: {
+      '--t-primary': '#047857',
+      '--t-primary-hover': '#065F46',
+      '--t-primary-soft': 'rgba(4, 120, 87, 0.09)',
+      '--t-primary-text': '#FFFFFF',
+      '--t-bg': '#F7FAF8',
+      '--t-card': '#FFFFFF',
+      '--t-subtle': '#ECFDF5',
+      '--t-border': '#DCE7E0',
+      '--t-text': '#0F172A',
+      '--t-text-secondary': '#334155',
+      '--t-muted': '#64748B',
+      '--t-chart-1': '#047857',
+      '--t-chart-2': '#1E293B',
+      '--t-chart-3': '#D97706',
+      ...LIGHT_SEMANTIC,
+    },
+  },
+  {
+    id: 'patisserie-teal',
+    name: 'Patisserie Teal',
+    family: 'Coastal Frost',
+    swatch: '#0F766E',
+    secondarySwatch: '#F4FAFA',
+    isDark: false,
+    vars: {
+      '--t-primary': '#0F766E',
+      '--t-primary-hover': '#115E59',
+      '--t-primary-soft': 'rgba(15, 118, 110, 0.09)',
+      '--t-primary-text': '#FFFFFF',
+      '--t-bg': '#F5FAFA',
+      '--t-card': '#FFFFFF',
+      '--t-subtle': '#EBF5F4',
+      '--t-border': '#D5E6E4',
+      '--t-text': '#0F172A',
+      '--t-text-secondary': '#334155',
+      '--t-muted': '#5F7174',
+      '--t-chart-1': '#0F766E',
+      '--t-chart-2': '#1E293B',
+      '--t-chart-3': '#D97706',
+      ...LIGHT_SEMANTIC,
+    },
+  },
+  {
+    id: 'royal-sapphire',
+    name: 'Royal Sapphire',
+    family: 'French Cobalt',
+    swatch: '#1D4ED8',
+    secondarySwatch: '#F8FAFC',
+    isDark: false,
+    vars: {
+      '--t-primary': '#1D4ED8',
+      '--t-primary-hover': '#1E40AF',
+      '--t-primary-soft': 'rgba(29, 78, 216, 0.09)',
+      '--t-primary-text': '#FFFFFF',
+      '--t-bg': '#F8FAFC',
+      '--t-card': '#FFFFFF',
+      '--t-subtle': '#EFF6FF',
+      '--t-border': '#E2E8F0',
+      '--t-text': '#0F172A',
+      '--t-text-secondary': '#334155',
+      '--t-muted': '#64748B',
+      '--t-chart-1': '#1D4ED8',
+      '--t-chart-2': '#0F172A',
+      '--t-chart-3': '#0284C7',
+      ...LIGHT_SEMANTIC,
+    },
+  },
+  {
+    id: 'plum-orchid',
+    name: 'Plum Orchid',
+    family: 'Fig & Lavender',
+    swatch: '#6D28D9',
+    secondarySwatch: '#FAF9FC',
+    isDark: false,
+    vars: {
+      '--t-primary': '#6D28D9',
+      '--t-primary-hover': '#5B21B6',
+      '--t-primary-soft': 'rgba(109, 40, 217, 0.09)',
+      '--t-primary-text': '#FFFFFF',
+      '--t-bg': '#FAF9FC',
+      '--t-card': '#FFFFFF',
+      '--t-subtle': '#F3F0FF',
+      '--t-border': '#E5E1EE',
+      '--t-text': '#18181B',
+      '--t-text-secondary': '#3F3F46',
+      '--t-muted': '#71717A',
+      '--t-chart-1': '#6D28D9',
+      '--t-chart-2': '#27272A',
+      '--t-chart-3': '#DB2777',
+      ...LIGHT_SEMANTIC,
+    },
+  },
+  {
+    id: 'midnight-gold',
+    name: 'Midnight Gold',
+    family: 'Noir Studio',
+    swatch: '#F59E0B',
+    secondarySwatch: '#0B1120',
+    isDark: true,
+    vars: {
+      '--t-primary': '#F59E0B',
+      '--t-primary-hover': '#D97706',
+      '--t-primary-soft': 'rgba(245, 158, 11, 0.16)',
+      '--t-primary-text': '#0F172A',
+      '--t-bg': '#0B1120',
+      '--t-card': '#111827',
+      '--t-subtle': '#1E293B',
+      '--t-border': '#263244',
+      '--t-text': '#F8FAFC',
+      '--t-text-secondary': '#CBD5E1',
+      '--t-muted': '#94A3B8',
+      '--t-chart-1': '#F59E0B',
+      '--t-chart-2': '#38BDF8',
+      '--t-chart-3': '#34D399',
+      ...DARK_SEMANTIC,
+    },
+  },
+  {
+    id: 'obsidian-rose',
+    name: 'Obsidian Rose',
+    family: 'Midnight Velvet',
+    swatch: '#FB7185',
+    secondarySwatch: '#121016',
+    isDark: true,
+    vars: {
+      '--t-primary': '#FB7185',
+      '--t-primary-hover': '#F43F5E',
+      '--t-primary-soft': 'rgba(251, 113, 133, 0.16)',
+      '--t-primary-text': '#1F0B12',
+      '--t-bg': '#121016',
+      '--t-card': '#1A1721',
+      '--t-subtle': '#252130',
+      '--t-border': '#322D40',
+      '--t-text': '#FAF8FC',
+      '--t-text-secondary': '#D4CEDF',
+      '--t-muted': '#9B92AB',
+      '--t-chart-1': '#FB7185',
+      '--t-chart-2': '#A78BFA',
+      '--t-chart-3': '#FBBF24',
+      ...DARK_SEMANTIC,
+    },
+  },
+  {
+    id: 'dark-matcha',
+    name: 'Dark Matcha',
+    family: 'Deep Pine Mint',
+    swatch: '#34D399',
+    secondarySwatch: '#0A1412',
+    isDark: true,
+    vars: {
+      '--t-primary': '#34D399',
+      '--t-primary-hover': '#10B981',
+      '--t-primary-text': '#052E22',
+      '--t-primary-soft': 'rgba(52, 211, 153, 0.15)',
+      '--t-bg': '#0A1412',
+      '--t-card': '#101E1B',
+      '--t-subtle': '#172B27',
+      '--t-border': '#233D37',
+      '--t-text': '#F1FBF7',
+      '--t-text-secondary': '#C5DED6',
+      '--t-muted': '#85A69D',
+      '--t-chart-1': '#34D399',
+      '--t-chart-2': '#60A5FA',
+      '--t-chart-3': '#FBBF24',
+      ...DARK_SEMANTIC,
+    },
+  },
+  {
+    id: 'espresso-copper',
+    name: 'Espresso Copper',
+    family: 'Dark Ganache',
+    swatch: '#FB923C',
+    secondarySwatch: '#15100D',
+    isDark: true,
+    vars: {
+      '--t-primary': '#FB923C',
+      '--t-primary-hover': '#F97316',
+      '--t-primary-soft': 'rgba(251, 146, 60, 0.16)',
+      '--t-primary-text': '#241004',
+      '--t-bg': '#15100D',
+      '--t-card': '#1F1814',
+      '--t-subtle': '#2B221D',
+      '--t-border': '#3B2F28',
+      '--t-text': '#FAF5F0',
+      '--t-text-secondary': '#D9CFC7',
+      '--t-muted': '#9F9186',
+      '--t-chart-1': '#FB923C',
+      '--t-chart-2': '#FBBF24',
+      '--t-chart-3': '#34D399',
+      ...DARK_SEMANTIC,
+    },
+  },
+  {
+    id: 'arctic-cobalt',
+    name: 'Arctic Cobalt',
+    family: 'Oceanic Slate',
+    swatch: '#38BDF8',
+    secondarySwatch: '#0B1320',
+    isDark: true,
+    vars: {
+      '--t-primary': '#38BDF8',
+      '--t-primary-hover': '#0EA5E9',
+      '--t-primary-soft': 'rgba(56, 189, 248, 0.16)',
+      '--t-primary-text': '#082032',
+      '--t-bg': '#0B1320',
+      '--t-card': '#111C2E',
+      '--t-subtle': '#192840',
+      '--t-border': '#253856',
+      '--t-text': '#F0F7FF',
+      '--t-text-secondary': '#C8D8EC',
+      '--t-muted': '#87A1BF',
+      '--t-chart-1': '#38BDF8',
+      '--t-chart-2': '#818CF8',
+      '--t-chart-3': '#34D399',
+      ...DARK_SEMANTIC,
+    },
+  },
+];
+
+export function getThemeStyle(theme: AppTheme): CSSProperties {
+  return theme.vars as unknown as CSSProperties;
+}

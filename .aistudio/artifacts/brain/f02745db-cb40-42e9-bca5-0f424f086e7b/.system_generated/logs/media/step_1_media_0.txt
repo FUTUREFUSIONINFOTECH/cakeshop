@@ -1,0 +1,1971 @@
+# CAKE SHOP 360
+## Complete Cake Shop E-Commerce, Online Ordering, Bulk & Group Ordering, Home Delivery and POS Management System
+
+**Document Type:** Software Project Requirement Document (SRS)
+
+**Version:** 2.0 – Full Updated Edition
+
+**Project Category:** E-Commerce | Bakery Management | Online Ordering | Bulk Ordering | Group Ordering | POS Billing
+
+**Platforms:**
+1. Customer Mobile Application
+2. Customer E-Commerce Website
+3. Cake Shop Owner Mobile Application
+4. Cake Shop Owner Website / Dashboard
+5. POS Billing System
+6. Delivery Management
+7. Super Admin Web Portal
+
+**Business Model:** Multi-Shop E-Commerce + Immediate Orders + Advance Pre-Booking + Bulk Orders + Team / Group Orders + Home Delivery + Store Pickup + POS Billing.
+
+---
+
+# 1. PROJECT OVERVIEW
+
+Cake Shop 360 is a complete digital business management and e-commerce platform designed for cake shops, bakeries, confectionery stores, and birthday party supply businesses.
+
+The platform connects customers and cake shop owners through mobile applications and websites.
+
+Cake shop owners can register their businesses, manage product catalogs, upload product images, add complete product descriptions, configure prices, manage customization options, receive online orders, manage bulk orders, process team orders, handle advance bookings, and manage physical store sales through an integrated POS billing system.
+
+Customers can browse different cake varieties, bakery items, chocolates, sweets, birthday party supplies, and customized party packages.
+
+They can place immediate orders, schedule future bookings, request bulk orders, create team/group orders, and choose between home delivery and store pickup.
+
+The system also provides advance payment, balance payment, online payment, and Cash on Delivery options.
+
+The POS module integrates physical counter sales with online business operations through centralized product, inventory, payment, and reporting management.
+
+# 2. PROJECT OBJECTIVES
+
+- Digitize traditional cake shop operations.
+- Provide customer mobile applications and websites.
+- Provide shop owner mobile applications and management websites.
+- Support multiple cake shops on one platform.
+- Enable shop owners to manage products and categories.
+- Provide professional e-commerce product listing and details pages.
+- Support customized cakes and party products.
+- Enable immediate online ordering.
+- Support advance pre-booking.
+- Provide home delivery and store pickup.
+- Support online payments and Cash on Delivery.
+- Enable advance payment and remaining balance collection.
+- Support bulk orders and quotation management.
+- Support team and group ordering.
+- Enable participant-wise product selection and payments.
+- Integrate POS billing.
+- Synchronize online and offline inventory.
+- Provide complete sales and financial reports.
+
+# 3. SYSTEM ARCHITECTURE
+
+The platform consists of six major application areas.
+
+## 3.1 Customer Platform
+
+- Customer Android Application.
+- Customer Website.
+- Customer Registration and Login.
+- Shop Discovery.
+- Product Browsing.
+- Product Details.
+- Cake Customization.
+- Shopping Cart.
+- Checkout.
+- Immediate Orders.
+- Advance Pre-Booking.
+- Bulk Orders.
+- Team / Group Orders.
+- Home Delivery.
+- Store Pickup.
+- Online Payments.
+- Cash on Delivery.
+- Order Tracking.
+- Reviews and Ratings.
+
+## 3.2 Cake Shop Owner Platform
+
+- Shop Owner Android Application.
+- Shop Owner Website.
+- Shop Registration.
+- Shop Profile Management.
+- Category Management.
+- Product Management.
+- Product Variant Management.
+- Order Management.
+- Advance Booking Management.
+- Bulk Order Management.
+- Quotation Management.
+- Group Order Management.
+- Delivery Management.
+- Payment Management.
+- Customer Management.
+- Inventory Management.
+- POS Billing.
+- Reports and Analytics.
+
+## 3.3 POS Billing Platform
+
+- Physical Counter Sales.
+- Product Selection.
+- Barcode Scanning.
+- Customer Billing.
+- Customized Cake Booking.
+- Advance Booking Billing.
+- Payment Collection.
+- Invoice Generation.
+- Invoice Printing.
+- PDF Invoice.
+- WhatsApp Invoice Sharing.
+- Offline Billing Support.
+- Inventory Synchronization.
+
+## 3.4 Delivery Platform
+
+- Delivery Personnel Management.
+- Delivery Assignment.
+- Delivery Address.
+- Delivery Time Slots.
+- Delivery Status.
+- Delivery Tracking.
+- Delivery Confirmation.
+
+## 3.5 Super Admin Platform
+
+- Shop Verification.
+- Shop Approval.
+- Shop Management.
+- Customer Management.
+- Order Monitoring.
+- Bulk Order Monitoring.
+- Group Order Monitoring.
+- Payment Monitoring.
+- Commission Management.
+- Subscription Management.
+- Platform Reports.
+
+## 3.6 Centralized Backend
+
+The centralized backend manages:
+
+- Authentication.
+- Users and Permissions.
+- Shops.
+- Products.
+- Categories.
+- Orders.
+- Bookings.
+- Bulk Requests.
+- Group Orders.
+- Quotations.
+- Payments.
+- Inventory.
+- POS Transactions.
+- Delivery.
+- Notifications.
+- Reports.
+
+# 4. CUSTOMER APPLICATION & WEBSITE
+
+Customers can access the platform through an Android application or website.
+
+## 4.1 Customer Registration & Login
+
+Features:
+
+- Customer Registration.
+- Login using Mobile Number or Email.
+- OTP Verification.
+- Password Management.
+- Forgot Password.
+- Reset Password.
+- Profile Management.
+- Profile Picture.
+- Mobile Number Verification.
+- Logout.
+
+Customer Profile:
+
+- Full Name.
+- Mobile Number.
+- Email Address.
+- Date of Birth (optional).
+- Saved Addresses.
+- Order History.
+- Wishlist.
+
+## 4.2 Shop Discovery & Selection
+
+Customers can discover and select available cake shops.
+
+Features:
+
+- Display available shops.
+- Shop Name.
+- Shop Logo.
+- Shop Banner.
+- Shop Address.
+- Shop Location.
+- Opening Hours.
+- Shop Contact Information.
+- Shop Ratings.
+- Delivery Availability.
+- Store Pickup Availability.
+- Search Shops.
+- Filter Shops by Location.
+- View Shop Details.
+
+Each shop maintains its own products, prices, availability, delivery charges, and business settings.
+
+The platform can support a centralized multi-shop marketplace and individual shop storefronts.
+
+## 4.3 Customer Home Screen
+
+The home screen should display:
+
+- Shop Logo.
+- Shop Banner.
+- Search Bar.
+- Product Categories.
+- Featured Products.
+- Popular Cakes.
+- Best Sellers.
+- New Arrivals.
+- Special Offers.
+- Festival Collections.
+- Birthday Collections.
+- Wedding Collections.
+- Party Packages.
+- Recommended Products.
+- Recently Viewed Products.
+
+Dedicated home screen shortcuts:
+
+- Shop Products.
+- Bulk Orders.
+- Group Orders.
+- Advance Pre-Booking.
+- My Orders.
+
+# 5. PRODUCT CATEGORY MANAGEMENT – CUSTOMER VIEW
+
+The system should support category-wise product browsing.
+
+## 5.1 Cakes
+
+- Birthday Cakes.
+- Wedding Cakes.
+- Anniversary Cakes.
+- Engagement Cakes.
+- Theme Cakes.
+- Designer Cakes.
+- Photo Cakes.
+- Chocolate Cakes.
+- Black Forest Cakes.
+- White Forest Cakes.
+- Red Velvet Cakes.
+- Fresh Cream Cakes.
+- Fondant Cakes.
+- Customized Cakes.
+- Eggless Cakes.
+- Sugar-Free Cakes.
+
+## 5.2 Bakery Items
+
+- Pastries.
+- Cupcakes.
+- Muffins.
+- Brownies.
+- Donuts.
+- Cookies.
+- Biscuits.
+- Puffs.
+- Sandwiches.
+- Bread.
+- Buns.
+
+## 5.3 Chocolates & Sweets
+
+- Handmade Chocolates.
+- Chocolate Boxes.
+- Candies.
+- Gift Hampers.
+- Assorted Chocolates.
+- Sweets.
+
+## 5.4 Birthday Party Supplies
+
+- Birthday Balloons.
+- Birthday Banners.
+- Birthday Caps.
+- Birthday Candles.
+- Number Candles.
+- Cake Toppers.
+- Party Poppers.
+- Birthday Decorations.
+- Return Gifts.
+- Party Accessories.
+
+## 5.5 Party Accessories
+
+- Disposable Plates.
+- Paper Cups.
+- Spoons.
+- Table Decorations.
+- Party Kits.
+- Gift Wrapping Materials.
+- Decorative Items.
+
+## 5.6 Party Combos
+
+- Cake + Candle Combo.
+- Cake + Balloon Combo.
+- Cake + Decoration Combo.
+- Birthday Gift Combo.
+- Complete Birthday Party Package.
+- Customized Birthday Packages.
+
+Shop owners can create additional categories and subcategories.
+
+# 6. E-COMMERCE PRODUCT LISTING PAGE
+
+The customer application and website should provide a professional e-commerce experience similar to Amazon and Flipkart.
+
+## 6.1 Product Listing Layout
+
+Each product card should display:
+
+- Product Image.
+- Product Name.
+- Short Description.
+- Original Price.
+- Selling Price.
+- Discount Percentage.
+- Star Rating.
+- Availability Status.
+- Best Seller Label.
+- New Arrival Label.
+- Add to Cart.
+- Wishlist.
+- View Details.
+
+## 6.2 Product Listing Features
+
+- Grid View.
+- List View.
+- Search Products.
+- Category Filter.
+- Subcategory Filter.
+- Price Filter.
+- Rating Filter.
+- Product Availability Filter.
+- Cake Flavour Filter.
+- Weight Filter.
+- Egg / Eggless Filter.
+- Discount Filter.
+
+## 6.3 Sorting
+
+- Popularity.
+- Price Low to High.
+- Price High to Low.
+- New Arrivals.
+- Best Sellers.
+- Customer Ratings.
+- Discounts.
+
+## 6.4 Quick View
+
+Customers can view:
+
+- Product Image.
+- Product Name.
+- Price.
+- Short Description.
+- Available Variants.
+- Add to Cart.
+- View Full Details.
+
+# 7. INDIVIDUAL PRODUCT DETAILS PAGE
+
+Every product must have a separate Product Details Page.
+
+When a customer clicks a product from the listing page, the application should navigate to a separate page containing complete product information.
+
+## 7.1 Product Image Gallery
+
+- Main Product Image.
+- Multiple Product Images.
+- Thumbnail Gallery.
+- Image Zoom.
+- Full-Screen Image View.
+- Product Design Images.
+- Reference Images.
+
+## 7.2 Product Information
+
+- Product Name.
+- Product ID / SKU.
+- Product Category.
+- Short Description.
+- Detailed Description.
+- Original Price.
+- Selling Price.
+- Discount Percentage.
+- Customer Ratings.
+- Customer Reviews.
+- Availability Status.
+- Stock Availability.
+
+## 7.3 Complete Product Description
+
+For cakes:
+
+- Cake Name.
+- Cake Flavour.
+- Cake Weight.
+- Cake Layers.
+- Cream Type.
+- Ingredients.
+- Egg / Eggless.
+- Number of Servings.
+- Cake Dimensions.
+- Storage Instructions.
+- Shelf Life.
+- Allergen Information.
+- Preparation Time.
+- Special Instructions.
+
+For other products:
+
+- Product Specifications.
+- Size.
+- Colour.
+- Material.
+- Pack Quantity.
+- Brand.
+- Usage Instructions.
+- Storage Instructions.
+
+## 7.4 Cake Customization
+
+- Cake Weight.
+- Flavour.
+- Egg / Eggless.
+- Cream Type.
+- Cake Shape.
+- Cake Design.
+- Cake Theme.
+- Cake Colour.
+- Photo Upload.
+- Custom Cake Message.
+- Additional Toppings.
+- Extra Decorations.
+- Special Instructions.
+
+Prices must update automatically according to selected options.
+
+## 7.5 Delivery Information
+
+- PIN Code Verification.
+- Delivery Availability.
+- Estimated Delivery Time.
+- Available Delivery Dates.
+- Available Time Slots.
+- Store Pickup Availability.
+- Preparation Time.
+- Minimum Advance Booking Period.
+- Delivery Charges.
+
+## 7.6 Purchase Options
+
+- Quantity Selection.
+- Add to Cart.
+- Buy Now.
+- Add to Wishlist.
+- Home Delivery.
+- Store Pickup.
+- Immediate Order.
+- Advance Pre-Booking.
+
+## 7.7 Reviews & Ratings
+
+- Overall Product Rating.
+- Star-wise Rating.
+- Customer Reviews.
+- Customer Feedback.
+- Customer Images.
+- Verified Purchase Reviews.
+
+## 7.8 Related Products
+
+- Similar Cakes.
+- Related Bakery Products.
+- Frequently Bought Together.
+- Birthday Accessories.
+- Party Combos.
+- Recommended Products.
+- Recently Viewed Products.
+
+# 8. SHOPPING CART & CHECKOUT
+
+## 8.1 Shopping Cart
+
+- Add Products.
+- Remove Products.
+- Update Quantity.
+- Update Product Variants.
+- Display Product Images.
+- Display Item Prices.
+- Display Subtotal.
+- Apply Coupons.
+- Calculate Discounts.
+- Calculate Delivery Charges.
+- Calculate Taxes.
+- Display Grand Total.
+
+## 8.2 Checkout
+
+Customers can select:
+
+- Delivery Address.
+- Home Delivery or Store Pickup.
+- Immediate Order or Advance Booking.
+- Preferred Date.
+- Preferred Time Slot.
+- Payment Method.
+- Special Instructions.
+
+The system must validate stock and preparation capacity before confirming an order.
+
+# 9. IMMEDIATE ORDER MANAGEMENT
+
+Customers can place orders for products available for immediate preparation or dispatch.
+
+Workflow:
+
+1. Customer selects a product.
+2. Views product details.
+3. Selects customization.
+4. Adds product to cart.
+5. Selects delivery or pickup.
+6. Selects an available time slot.
+7. Completes payment.
+8. Shop receives the order.
+9. Shop accepts and prepares the order.
+10. Order is delivered or collected.
+
+Immediate orders must follow shop preparation capacity.
+
+# 10. HOME DELIVERY MANAGEMENT
+
+Features:
+
+- Delivery Address.
+- PIN Code Validation.
+- Delivery Area Management.
+- Delivery Charges.
+- Delivery Time Slots.
+- Online Payment.
+- Cash on Delivery.
+- Order Preparation Status.
+- Delivery Assignment.
+- Out for Delivery.
+- Order Tracking.
+- Delivery Confirmation.
+
+Order Workflow:
+
+Order Placed → Accepted → Preparing → Ready → Out for Delivery → Delivered → Completed.
+
+# 11. STORE PICKUP / TAKEAWAY
+
+Customers can place an order online and collect it from the shop.
+
+Workflow:
+
+1. Select products.
+2. Choose Store Pickup.
+3. Select pickup date and time.
+4. Place order.
+5. Shop confirms.
+6. Shop prepares products.
+7. Shop marks Ready for Pickup.
+8. Customer visits shop.
+9. Customer pays remaining balance if applicable.
+10. Customer collects products.
+
+# 12. ADVANCE PRE-BOOKING MANAGEMENT
+
+Customers can book products for future dates.
+
+Features:
+
+- Future Booking Date.
+- Preferred Time.
+- Cake Weight.
+- Flavour.
+- Cake Design.
+- Photo Upload.
+- Custom Message.
+- Special Instructions.
+- Advance Payment.
+- Remaining Balance.
+- Booking Confirmation.
+- Booking Status.
+- Upcoming Booking Calendar.
+
+## 12.1 Advance Payment Example
+
+| Description | Amount |
+|---|---:|
+| Total Order | ₹2,000 |
+| Advance Payment | ₹500 |
+| Remaining Balance | ₹1,500 |
+
+Workflow:
+
+1. Customer selects Advance Pre-Booking.
+2. Selects future date and time.
+3. Customizes product.
+4. System calculates total amount.
+5. System calculates advance amount.
+6. Customer pays advance online.
+7. Shop reviews and confirms booking.
+8. Shop prepares product.
+9. Customer pays remaining balance.
+10. Customer collects or receives the order.
+
+Shop owners can configure fixed or percentage-based advance payments.
+
+# 13. PAYMENT MANAGEMENT
+
+## 13.1 Online Payments
+
+- UPI.
+- Debit Card.
+- Credit Card.
+- Net Banking.
+- Payment Gateway Integration.
+
+## 13.2 Cash on Delivery
+
+Customers can pay the full amount at the time of eligible home deliveries.
+
+## 13.3 Advance Payment
+
+Applicable for advance bookings and customized products.
+
+## 13.4 Payment Status
+
+- Pending.
+- Advance Paid.
+- Partially Paid.
+- Fully Paid.
+- Payment Failed.
+- Refund Pending.
+- Partially Refunded.
+- Fully Refunded.
+
+## 13.5 Payment Configuration
+
+- Advance Payment Percentage.
+- Fixed Advance Amount.
+- Full Online Payment.
+- Cash on Delivery.
+- Store Pickup Balance Collection.
+- Refund Rules.
+
+All payment transactions must have unique references and server-side verification.
+
+# 14. CUSTOMER ORDER TRACKING
+
+Customers can view:
+
+- Order Number.
+- Shop Details.
+- Product Details.
+- Order Date.
+- Delivery / Pickup Date.
+- Payment Details.
+- Advance Amount.
+- Remaining Balance.
+- Delivery Details.
+- Order Status History.
+
+Order Status:
+
+1. Order Placed.
+2. Accepted.
+3. Confirmed.
+4. Preparing.
+5. Ready for Pickup.
+6. Out for Delivery.
+7. Delivered.
+8. Completed.
+9. Cancelled.
+
+# 15. BULK ORDER MANAGEMENT – CUSTOMER SIDE
+
+The platform must provide a dedicated Bulk Orders option.
+
+Bulk orders are intended for customers who require large quantities of cakes, bakery items, chocolates, sweets, and party supplies.
+
+Use Cases:
+
+- Birthday Parties.
+- Wedding Functions.
+- Engagement Functions.
+- Corporate Events.
+- Office Celebrations.
+- School Functions.
+- College Events.
+- Festivals.
+- Catering Requirements.
+- Wholesale Purchases.
+
+## 15.1 Bulk Order Request
+
+Customers can submit bulk order requests through the Customer App and Website.
+
+Customer Information:
+
+- Customer Name.
+- Mobile Number.
+- Email Address.
+- Organization Name.
+- Contact Person.
+
+Event Information:
+
+- Event Type.
+- Event Name.
+- Event Date.
+- Event Time.
+- Event Location.
+- Delivery Address.
+- PIN Code.
+- Special Instructions.
+
+Product Requirements:
+
+- Product Category.
+- Product Name.
+- Required Quantity.
+- Cake Weight.
+- Cake Flavour.
+- Egg / Eggless.
+- Customization Requirements.
+- Reference Images.
+- Packaging Requirements.
+
+## 15.2 Bulk Order Examples
+
+| Product | Quantity |
+|---|---:|
+| 2kg Birthday Cakes | 10 |
+| Cupcakes | 100 |
+| Brownies | 50 |
+| Chocolates | 100 |
+| Birthday Candles | 20 |
+| Party Balloons | 50 |
+
+Customers can request multiple products within one bulk order.
+
+## 15.3 Bulk Order Request Types
+
+**A. Catalog-Based Bulk Order**
+
+- Browse Shop Products.
+- Select Multiple Products.
+- Enter Required Quantities.
+- Customize Products.
+- Submit Bulk Request.
+
+**B. Custom Bulk Order**
+
+- Product Description.
+- Required Quantity.
+- Reference Images.
+- Expected Budget.
+- Required Date.
+- Special Requirements.
+
+The shop owner can review and send a quotation.
+
+## 15.4 Bulk Order Quotation
+
+Quotation Information:
+
+- Quotation Number.
+- Customer Details.
+- Product Details.
+- Quantity.
+- Unit Price.
+- Bulk Discount.
+- Customization Charges.
+- Packaging Charges.
+- Delivery Charges.
+- Taxes.
+- Total Amount.
+- Advance Payment.
+- Remaining Balance.
+- Quotation Validity.
+- Expected Preparation Date.
+- Delivery Date.
+
+Customers can accept or reject quotations.
+
+## 15.5 Bulk Order Payment
+
+- Full Online Payment.
+- Advance Payment.
+- Remaining Balance.
+- UPI.
+- Debit Card.
+- Credit Card.
+- Net Banking.
+- Cash Collection, where permitted.
+
+Example:
+
+| Description | Amount |
+|---|---:|
+| Total Bulk Order | ₹25,000 |
+| Advance (30%) | ₹7,500 |
+| Remaining Balance | ₹17,500 |
+
+## 15.6 Bulk Order Tracking
+
+Customers can view:
+
+- Bulk Order Number.
+- Request Details.
+- Quotation Details.
+- Quotation Status.
+- Payment Status.
+- Preparation Status.
+- Delivery Date.
+- Delivery Status.
+- Remaining Balance.
+
+Bulk Order Status:
+
+- Request Submitted.
+- Under Review.
+- Quotation Prepared.
+- Quotation Sent.
+- Quotation Accepted.
+- Advance Payment Pending.
+- Advance Paid.
+- Order Confirmed.
+- Preparing.
+- Partially Ready.
+- Ready for Dispatch.
+- Out for Delivery.
+- Delivered.
+- Completed.
+- Rejected / Cancelled.
+
+# 16. BULK ORDER MANAGEMENT – SHOP OWNER SIDE
+
+The Shop Owner App and Website must contain a separate Bulk Orders Dashboard.
+
+## 16.1 Dashboard
+
+- New Bulk Requests.
+- Pending Requests.
+- Quotations Pending.
+- Quotations Sent.
+- Quotations Accepted.
+- Advance Payment Pending.
+- Confirmed Bulk Orders.
+- Orders Under Preparation.
+- Upcoming Bulk Orders.
+- Partially Ready Orders.
+- Completed Orders.
+- Cancelled Orders.
+
+## 16.2 Request Management
+
+Shop owners can:
+
+- View Bulk Requests.
+- View Customer Details.
+- View Event Information.
+- View Required Products.
+- View Quantities.
+- View Reference Images.
+- Check Stock.
+- Check Raw Material Availability.
+- Check Preparation Capacity.
+- Accept or Reject Requests.
+- Request Additional Information.
+- Prepare Quotations.
+
+## 16.3 Bulk Pricing
+
+Shop owners can configure quantity-based pricing.
+
+Example:
+
+| Quantity | Price Per Unit |
+|---|---:|
+| 1–10 | ₹500 |
+| 11–25 | ₹475 |
+| 26–50 | ₹450 |
+| 51–100 | Custom Price |
+
+Prices are illustrative and configurable.
+
+## 16.4 Preparation Management
+
+- Preparation Scheduling.
+- Staff Assignment.
+- Raw Material Allocation.
+- Product Quantity Tracking.
+- Preparation Progress.
+- Partial Completion.
+- Packaging.
+- Dispatch Scheduling.
+
+## 16.5 Delivery Management
+
+- Delivery Assignment.
+- Multiple Delivery Addresses.
+- Delivery Charges.
+- Delivery Scheduling.
+- Dispatch Tracking.
+- Delivery Confirmation.
+
+## 16.6 Financial Management
+
+- Quotation Amount.
+- Advance Received.
+- Remaining Balance.
+- Discounts.
+- Additional Charges.
+- Taxes.
+- Refunds.
+- Final Payment Collection.
+
+# 17. TEAM / GROUP ORDERING – CUSTOMER SIDE
+
+The platform should support Team Ordering / Group Ordering.
+
+This feature allows multiple customers to join a shared order, select their own products, and create one consolidated order.
+
+Use Cases:
+
+- Office Birthday Celebrations.
+- Team Celebrations.
+- School Functions.
+- College Events.
+- Family Parties.
+- Friends' Celebrations.
+- Corporate Meetings.
+- Group Events.
+
+## 17.1 Create Group Order
+
+A customer can create a group order by providing:
+
+- Group Name.
+- Selected Cake Shop.
+- Event Type.
+- Event Date.
+- Delivery / Pickup Date.
+- Preferred Time.
+- Group Order Deadline.
+- Optional Group Budget.
+- Delivery Address.
+- Special Instructions.
+
+The system generates:
+
+- Unique Group Order ID.
+- Group Code.
+- Invitation Link.
+- QR Code.
+
+## 17.2 Invite Participants
+
+The organizer can invite participants through:
+
+- Invitation Link.
+- Group Code.
+- QR Code.
+- Direct Invitation.
+
+Only invited or authorized participants can join private groups.
+
+## 17.3 Join Group Order
+
+Participants can:
+
+- Join Group.
+- View Group Details.
+- Browse Products.
+- Select Products.
+- Choose Variants.
+- Customize Products.
+- Add Products to Group Cart.
+- Update Their Own Selections.
+- Remove Their Own Selections.
+- View Their Own Amount.
+
+## 17.4 Individual Product Selection
+
+Example:
+
+| Participant | Product | Quantity |
+|---|---|---:|
+| Arun | Chocolate Cake | 1 |
+| Priya | Cupcakes | 6 |
+| Kumar | Brownies | 10 |
+| Divya | Chocolates | 5 |
+| Ravi | Party Balloons | 10 |
+
+The system consolidates all selections into one group order.
+
+## 17.5 Group Order Payment Options
+
+**A. Organizer Pays**
+
+The group organizer pays the complete amount.
+
+**B. Individual Payment**
+
+Each participant pays for their selected products.
+
+**C. Split Payment**
+
+The order amount is divided among participants based on configured allocation rules.
+
+The organizer selects the permitted payment method during group creation.
+
+## 17.6 Group Order Summary
+
+- Group Name.
+- Group Code.
+- Organizer Details.
+- Participant Count.
+- Participant List.
+- Selected Products.
+- Individual Quantities.
+- Individual Amounts.
+- Group Total.
+- Delivery Charges.
+- Discounts.
+- Taxes.
+- Payment Status.
+- Remaining Amount.
+
+## 17.7 Group Order Workflow
+
+1. Customer creates a group.
+2. System generates invitation link and code.
+3. Organizer invites participants.
+4. Participants join the group.
+5. Members browse products.
+6. Members select products.
+7. System combines product selections.
+8. Organizer reviews the consolidated cart.
+9. Payment method is applied.
+10. Payment is completed.
+11. Group order is submitted.
+12. Shop confirms the order.
+13. Shop prepares all products.
+14. Products are delivered or collected.
+
+## 17.8 Group Order Status
+
+- Group Created.
+- Invitations Sent.
+- Participants Joined.
+- Product Selection in Progress.
+- Group Order Deadline Reached.
+- Final Order Review.
+- Payment Pending.
+- Payment Partially Completed.
+- Payment Completed.
+- Order Submitted.
+- Order Confirmed.
+- Preparing.
+- Ready for Pickup.
+- Out for Delivery.
+- Delivered.
+- Completed.
+- Cancelled.
+
+# 18. TEAM / GROUP ORDERING – SHOP OWNER SIDE
+
+The Shop Owner Application and Website must provide a separate Group Orders Management module.
+
+## 18.1 Group Order Dashboard
+
+- New Group Orders.
+- Active Group Orders.
+- Group Orders in Progress.
+- Participant Count.
+- Total Products.
+- Total Quantity.
+- Total Order Value.
+- Payment Pending.
+- Payment Completed.
+- Upcoming Group Deliveries.
+- Completed Group Orders.
+
+## 18.2 Group Order Details
+
+Shop owners can view:
+
+- Group Order Number.
+- Group Name.
+- Organizer Details.
+- Participant Information.
+- Participant-wise Product Selections.
+- Consolidated Product List.
+- Total Quantity.
+- Delivery / Pickup Details.
+- Event Date.
+- Group Deadline.
+- Payment Summary.
+
+## 18.3 Group Order Processing
+
+- Accept / Reject Group Orders.
+- Review Product Quantities.
+- Check Stock.
+- Check Preparation Capacity.
+- Confirm Delivery Schedule.
+- Update Preparation Status.
+- Manage Product Availability.
+- Manage Partial Preparation.
+- Update Order Status.
+
+## 18.4 Group Payment Management
+
+- Organizer Payments.
+- Individual Participant Payments.
+- Split Payment Records.
+- Total Received.
+- Pending Amount.
+- Payment Completion Status.
+
+## 18.5 Group Consolidated Billing
+
+The system should generate:
+
+- One Group Order Number.
+- One Consolidated Order Summary.
+- Individual Participant Payment Records.
+- Consolidated Shop Invoice.
+- Optional Individual Member Receipts.
+
+# 19. BULK ORDER VS GROUP ORDER
+
+| Feature | Bulk Order | Group Order |
+|---|---|---|
+| Main Purpose | Large Quantity Purchase | Multiple People Ordering Together |
+| Order Creator | Customer / Organization | Group Organizer |
+| Participants | Usually One Customer / Organization | Multiple Customers |
+| Product Selection | One or Multiple Products | Member-wise Selection |
+| Pricing | Bulk / Negotiated Pricing | Regular or Group Pricing |
+| Quotation | Supported | Optional |
+| Payment | Advance / Full / Balance | Organizer / Individual / Split |
+| Preparation | Bulk Preparation | Consolidated Preparation |
+| Delivery | One or Multiple Addresses | Configured Group Delivery / Pickup |
+
+Both must be separate order types and management modules.
+
+# 20. SHOP OWNER DASHBOARD
+
+The complete Shop Owner Dashboard should contain:
+
+## Dashboard Overview
+
+- Total Orders.
+- New Orders.
+- Pending Orders.
+- Confirmed Orders.
+- Preparing Orders.
+- Ready for Pickup.
+- Out for Delivery.
+- Completed Orders.
+- Cancelled Orders.
+- Today's Sales.
+- Monthly Sales.
+- Online Sales.
+- POS Sales.
+- Upcoming Pre-Bookings.
+- New Bulk Requests.
+- Confirmed Bulk Orders.
+- Active Group Orders.
+- Pending Payments.
+- Low Stock Products.
+
+## Shop Profile Management
+
+- Shop Name.
+- Logo.
+- Banner.
+- Address.
+- Contact Information.
+- Operating Hours.
+- Holidays.
+- Delivery Settings.
+- Pickup Settings.
+- Shop Status.
+
+# 21. CATEGORY MANAGEMENT
+
+Shop owners can:
+
+- Create Categories.
+- Create Subcategories.
+- Edit Categories.
+- Delete Categories.
+- Upload Category Images.
+- Enable / Disable Categories.
+- Manage Display Order.
+
+# 22. PRODUCT MANAGEMENT
+
+Shop owners can add and manage products.
+
+Product Fields:
+
+- Product Name.
+- Product Code.
+- SKU.
+- Barcode.
+- Category.
+- Subcategory.
+- Short Description.
+- Detailed Description.
+- Product Images.
+- Original Price.
+- Selling Price.
+- Discount Price.
+- Product Variants.
+- Product Specifications.
+- Weight.
+- Size.
+- Flavour.
+- Egg / Eggless.
+- Ingredients.
+- Allergen Information.
+- Shelf Life.
+- Storage Instructions.
+- Preparation Time.
+- Stock Quantity.
+- Product Availability.
+
+## 22.1 Variant & Pricing Management
+
+Example:
+
+| Cake Weight | Price |
+|---|---:|
+| 500g | ₹400 |
+| 1kg | ₹750 |
+| 1.5kg | ₹1,100 |
+| 2kg | ₹1,450 |
+
+Customization charges should be configurable.
+
+## 22.2 Product Availability
+
+- Available.
+- Out of Stock.
+- Temporarily Unavailable.
+- Made to Order.
+- Pre-Booking Only.
+- Immediate Order Available.
+
+# 23. ORDER MANAGEMENT
+
+Shop owners can manage all online orders.
+
+Features:
+
+- View Orders.
+- Accept Orders.
+- Reject Orders.
+- Confirm Orders.
+- Update Preparation Status.
+- Manage Delivery.
+- Manage Pickup.
+- View Customer Details.
+- View Payment Details.
+- View Cake Customization.
+- View Uploaded Reference Images.
+- View Booking Details.
+- Print Order Details.
+
+Order Status:
+
+- New Order.
+- Accepted.
+- Rejected.
+- Confirmed.
+- Preparing.
+- Ready for Pickup.
+- Out for Delivery.
+- Delivered.
+- Completed.
+- Cancelled.
+
+Maintain order status history with timestamps.
+
+# 24. ADVANCE BOOKING CALENDAR
+
+A dedicated calendar should display:
+
+- Daily Bookings.
+- Weekly Bookings.
+- Monthly Bookings.
+- Upcoming Bookings.
+- Booking Date.
+- Booking Time.
+- Customer Details.
+- Product Details.
+- Customization Details.
+- Reference Images.
+- Advance Payment.
+- Remaining Balance.
+- Preparation Schedule.
+
+The system must respect preparation capacity and prevent overbooking.
+
+# 25. DELIVERY MANAGEMENT
+
+## Delivery Configuration
+
+- Delivery Areas.
+- PIN Codes.
+- Delivery Charges.
+- Free Delivery Conditions.
+- Minimum Order Amount.
+- Delivery Time Slots.
+- Delivery Working Hours.
+- Maximum Delivery Distance.
+
+## Delivery Personnel
+
+- Add Delivery Person.
+- Update Details.
+- Assign Orders.
+- View Assigned Orders.
+- Update Delivery Status.
+- Delivery Confirmation.
+- Delivery History.
+
+## Delivery Status
+
+- Assigned.
+- Accepted.
+- Picked Up.
+- Out for Delivery.
+- Delivered.
+- Failed Delivery.
+
+Delivery proof can include customer OTP, timestamp, and remarks.
+
+# 26. POS BILLING SYSTEM
+
+The system must provide an integrated POS billing module for physical cake shop sales.
+
+## 26.1 POS Dashboard
+
+- New Bill.
+- Product Search.
+- Category Selection.
+- Barcode Scanning.
+- Customer Selection.
+- Cart Management.
+- Payment Collection.
+- Invoice Generation.
+- Sales History.
+- Returns.
+- Cancellations.
+
+## 26.2 Product Selection
+
+- Search Products.
+- Browse Categories.
+- Select Variants.
+- Select Cake Weight.
+- Select Flavour.
+- Select Quantity.
+- Add to Cart.
+- Update Quantity.
+- Remove Products.
+
+## 26.3 Billing Calculation
+
+- Item-wise Amount.
+- Subtotal.
+- Discount.
+- Coupon.
+- Applicable Tax / GST.
+- Delivery Charges.
+- Grand Total.
+- Amount Received.
+- Balance Amount.
+- Change Amount.
+
+## 26.4 POS Payment Methods
+
+- Cash.
+- UPI.
+- Debit Card.
+- Credit Card.
+- Split Payment.
+- Other Configured Methods.
+
+## 26.5 Invoice Management
+
+- Unique Invoice Number.
+- Print Invoice.
+- PDF Invoice.
+- WhatsApp Sharing.
+- Previous Invoices.
+- Reprint Invoice.
+- Authorized Cancellation.
+- Refund Management.
+
+## 26.6 POS Customer Management
+
+- Walk-in Customer.
+- Existing Customer.
+- New Customer Registration.
+- Mobile Number.
+- Purchase History.
+- Invoice History.
+
+## 26.7 POS Order Types
+
+- Direct Counter Sale.
+- Home Delivery Sale.
+- Store Pickup.
+- Advance Booking.
+- Customized Cake Booking.
+
+# 27. ONLINE & POS INTEGRATION
+
+Online orders and POS billing must use shared product, inventory, and transaction data.
+
+Example:
+
+Available Stock: 10 Cakes.
+
+- Online customer purchases 2.
+- POS availability becomes 8.
+- Shop sells 3 through POS.
+- Online availability becomes 5.
+
+Features:
+
+- Shared Product Catalog.
+- Shared Inventory.
+- Shared Customer Database.
+- Shared Order Management.
+- Shared Payment Records.
+- Unified Sales Reports.
+- Centralized Invoice Records.
+
+Reserved stock and future preparation capacity must be handled separately from finished stock.
+
+# 28. INVENTORY & STOCK MANAGEMENT
+
+## Product Inventory
+
+- Product-wise Stock.
+- Stock In.
+- Stock Out.
+- Available Quantity.
+- Reserved Quantity.
+- Low Stock Alerts.
+- Out of Stock Alerts.
+- Stock Adjustment.
+- Stock History.
+
+## Raw Material Management
+
+- Flour.
+- Sugar.
+- Butter.
+- Cream.
+- Chocolate.
+- Milk.
+- Eggs.
+- Baking Ingredients.
+- Decorations.
+- Packaging Materials.
+
+## Purchase Management
+
+- Supplier Management.
+- Purchase Orders.
+- Purchase Entries.
+- Purchase Quantity.
+- Purchase Cost.
+- Supplier Payments.
+- Purchase History.
+
+## Wastage Management
+
+- Damaged Products.
+- Expired Products.
+- Wasted Ingredients.
+- Wastage Quantity.
+- Wastage Cost.
+- Wastage Reports.
+
+# 29. CUSTOMER MANAGEMENT
+
+Shop owners can manage:
+
+- Customer List.
+- Customer Details.
+- Mobile Number.
+- Email.
+- Delivery Addresses.
+- Order History.
+- Purchase History.
+- Total Purchase Amount.
+- Customer Notes.
+- Customer Feedback.
+
+# 30. OFFERS & COUPON MANAGEMENT
+
+- Percentage Discounts.
+- Fixed Amount Discounts.
+- Product-Specific Discounts.
+- Category-Specific Discounts.
+- Minimum Order Value.
+- Maximum Discount.
+- Coupon Expiry.
+- First Order Offers.
+- Festival Offers.
+- Birthday Offers.
+- Combo Discounts.
+- Bulk Order Discounts.
+- Group Order Discounts.
+
+# 31. NOTIFICATION MANAGEMENT
+
+## Customer Notifications
+
+- Registration Confirmation.
+- OTP.
+- Order Placed.
+- Order Accepted.
+- Order Rejected.
+- Payment Successful.
+- Advance Payment Received.
+- Booking Confirmed.
+- Preparing.
+- Ready for Pickup.
+- Out for Delivery.
+- Delivered.
+- Cancellation.
+- Refund Updates.
+- Bulk Quotation Received.
+- Bulk Order Confirmation.
+- Group Invitation.
+- Participant Joined.
+- Group Order Deadline Reminder.
+- Group Payment Reminder.
+
+## Shop Owner Notifications
+
+- New Order.
+- New Pre-Booking.
+- New Bulk Request.
+- Bulk Quotation Response.
+- Bulk Advance Payment.
+- New Group Order.
+- Group Order Finalized.
+- Group Payment Updates.
+- Upcoming Booking Reminder.
+- Delivery Assignment.
+- Customer Cancellation.
+- Low Stock Alert.
+
+Channels:
+
+- Push Notifications.
+- SMS.
+- Email.
+- WhatsApp Integration, where configured.
+
+# 32. REPORTS & ANALYTICS
+
+## Sales Reports
+
+- Daily Sales.
+- Weekly Sales.
+- Monthly Sales.
+- Yearly Sales.
+- Online Sales.
+- POS Sales.
+- Delivery Sales.
+- Pickup Sales.
+
+## Order Reports
+
+- Total Orders.
+- Completed Orders.
+- Pending Orders.
+- Cancelled Orders.
+- Immediate Orders.
+- Advance Bookings.
+- Bulk Orders.
+- Group Orders.
+- Upcoming Orders.
+
+## Product Reports
+
+- Best-Selling Products.
+- Least-Selling Products.
+- Category-Wise Sales.
+- Product-Wise Revenue.
+- Stock Availability.
+
+## Financial Reports
+
+- Total Sales.
+- Cash Collections.
+- Online Collections.
+- UPI Collections.
+- Advance Payments.
+- Pending Balances.
+- Refunds.
+- Discounts.
+- Taxes.
+- Expenses.
+- Estimated Profit.
+
+## Bulk & Group Reports
+
+- Total Bulk Requests.
+- Confirmed Bulk Orders.
+- Bulk Revenue.
+- Quotation Conversion.
+- Group Orders.
+- Participant Count.
+- Group Payment Summary.
+- Bulk Preparation Costs.
+
+# 33. SUPER ADMIN PANEL
+
+The Super Admin manages the entire platform.
+
+## Dashboard
+
+- Total Registered Shops.
+- Active Shops.
+- Pending Shops.
+- Total Customers.
+- Total Orders.
+- Total Bulk Orders.
+- Total Group Orders.
+- Total Revenue.
+- Online Transactions.
+- POS Transactions.
+
+## Shop Management
+
+- View Registered Shops.
+- Verify Shop Details.
+- Approve Shops.
+- Reject Applications.
+- Activate Shops.
+- Deactivate Shops.
+- Manage Shop Owners.
+- View Shop Performance.
+
+## Customer Management
+
+- View Customers.
+- Customer Details.
+- Order History.
+- Complaints.
+- Account Management.
+
+## Platform Configuration
+
+- Global Categories.
+- Global Offers.
+- Commission Rules.
+- Subscription Plans.
+- Payment Configuration.
+- Notifications.
+- Platform Settings.
+
+## Financial Monitoring
+
+- Shop Transactions.
+- Payment Records.
+- Platform Commissions.
+- Subscription Payments.
+- Refund Monitoring.
+- Revenue Reports.
+
+# 34. USER ROLES & PERMISSIONS
+
+| Role | Responsibilities |
+|---|---|
+| Super Admin | Complete platform management |
+| Shop Owner | Manage individual cake shop |
+| Shop Manager | Daily shop operations |
+| Shop Staff | Orders and POS billing |
+| Delivery Person | Assigned deliveries |
+| Customer | Browse and purchase |
+| Group Organizer | Manage group orders |
+| Group Participant | Select products and pay |
+
+# 35. IMPORTANT BUSINESS RULES
+
+1. Only approved and active shops can accept orders.
+2. Each shop maintains separate products, pricing, inventory, and orders.
+3. Customers must select a shop before placing an order.
+4. Every product must have an individual details page.
+5. Product prices must update according to selected variants.
+6. Customized cake orders must save all selected options.
+7. Immediate orders must follow preparation capacity.
+8. Advance bookings must respect minimum advance notice.
+9. Advance payments must be configurable.
+10. Remaining balances must be calculated automatically.
+11. COD must be available only for eligible orders.
+12. Store pickup must support balance collection.
+13. Online and POS inventory must be synchronized.
+14. Reserved stock must not be sold again.
+15. Booking slots must respect preparation capacity.
+16. Every order must have a unique order number.
+17. Every POS bill must have a unique invoice number.
+18. Bulk and Group Orders must be maintained separately.
+19. Bulk quotations must have validity periods.
+20. Bulk order quantities must be checked against stock and production capacity.
+21. Group orders must generate unique invitation codes.
+22. Private group orders must allow only authorized participants.
+23. Participants should edit their own selections subject to the deadline.
+24. Group organizers must be able to finalize consolidated orders.
+25. Individual and split payments must be tracked separately.
+26. Group payment completion must follow configured confirmation rules.
+27. Refunds must be handled with proper transaction records.
+28. Shop owners must access only their own business information.
+29. All order and payment updates must maintain transaction history.
+30. Customer information must be protected.
+
+# 36. PROPOSED DATABASE COLLECTIONS
+
+The backend should use MongoDB collections.
+
+| Collection | Purpose |
+|---|---|
+| users | Customer and staff accounts |
+| shops | Shop information |
+| shopDocuments | Verification documents |
+| shopSettings | Shop configurations |
+| categories | Product categories |
+| subcategories | Subcategories |
+| products | Product master |
+| productVariants | Product variations |
+| productImages | Product galleries |
+| productReviews | Customer reviews |
+| wishlists | Wishlist |
+| carts | Shopping carts |
+| addresses | Delivery addresses |
+| orders | Online order records |
+| orderItems | Ordered products |
+| bookings | Advance bookings |
+| bookingSlots | Booking availability |
+| payments | Payment transactions |
+| refunds | Refund records |
+| deliveries | Delivery records |
+| deliveryPersons | Delivery staff |
+| inventory | Product stock |
+| stockTransactions | Stock movements |
+| rawMaterials | Ingredient inventory |
+| suppliers | Supplier records |
+| purchases | Purchase records |
+| posInvoices | POS bills |
+| posInvoiceItems | POS bill items |
+| coupons | Discount coupons |
+| bulkOrderRequests | Bulk requests |
+| bulkOrderItems | Bulk products |
+| bulkQuotations | Bulk quotations |
+| bulkOrderSchedules | Bulk preparation |
+| bulkOrderPayments | Bulk payments |
+| groupOrders | Group order master |
+| groupParticipants | Group members |
+| groupInvitations | Invitations |
+| groupCartItems | Member product selections |
+| groupPayments | Participant payments |
+| groupOrderItems | Consolidated products |
+| groupOrderActivity | Group activities |
+| notifications | Notification records |
+| supportTickets | Customer support |
+| shopReviews | Shop ratings |
+| auditLogs | Activity history |
+
+All shop-specific records must maintain the appropriate shop ID, and user permissions must be enforced at the backend level.
+
+# 37. TECHNOLOGY STACK
+
+| Component | Technology |
+|---|---|
+| Customer Mobile App | React Native + TypeScript |
+| Shop Owner Mobile App | React Native + TypeScript |
+| Customer Website | React.js |
+| Shop Owner Dashboard | React.js |
+| Super Admin Panel | React.js |
+| POS System | React.js |
+| Backend | Node.js + Express.js |
+| Database | MongoDB |
+| Authentication | JWT + OTP |
+| Online Payments | Payment Gateway |
+| Notifications | Firebase Cloud Messaging |
+| Real-Time Updates | Socket.IO |
+| Image Storage | Cloud Storage |
+| PDF Invoice | PDF Generation |
+| Barcode Scanning | Barcode SDK |
+| Maps & Location | Maps API |
+| Hosting | Cloud Hosting |
+| Version Control | Git & GitHub |
+
+# 38. SECURITY & SYSTEM REQUIREMENTS
+
+- Secure Authentication.
+- Role-Based Access Control.
+- Shop-Level Data Isolation.
+- Password Hashing.
+- OTP Verification.
+- Payment Gateway Verification.
+- API Authorization.
+- Input Validation.
+- Secure Image Uploads.
+- Database Backups.
+- Transaction History.
+- Audit Logs.
+- Rate Limiting.
+- Error Monitoring.
+- Secure Customer Information.
+- Group Invitation Authorization.
+- Secure Bulk Quotation Access.
+
+Payment confirmation must be verified on the backend using trusted payment gateway responses.
+
+# 39. EXPECTED FINAL DELIVERABLES
+
+## Customer Platform
+
+1. Customer Android Application.
+2. Customer Website.
+3. Customer Registration & Login.
+4. Shop Discovery.
+5. Product Categories.
+6. Product Listing.
+7. Individual Product Details.
+8. Cake Customization.
+9. Wishlist.
+10. Shopping Cart.
+11. Checkout.
+12. Immediate Ordering.
+13. Advance Pre-Booking.
+14. Bulk Ordering.
+15. Team / Group Ordering.
+16. Home Delivery.
+17. Store Pickup.
+18. Online Payment.
+19. Cash on Delivery.
+20. Order Tracking.
+21. Reviews & Ratings.
+
+## Shop Owner Platform
+
+1. Shop Owner Android Application.
+2. Shop Owner Website.
+3. Shop Registration.
+4. Shop Approval.
+5. Shop Profile Management.
+6. Category Management.
+7. Product Management.
+8. Product Variant Management.
+9. Order Management.
+10. Advance Booking Calendar.
+11. Bulk Order Management.
+12. Quotation Management.
+13. Group Order Management.
+14. Participant Payment Management.
+15. Delivery Management.
+16. Customer Management.
+17. Inventory Management.
+18. POS Billing.
+19. Reports & Analytics.
+
+## Super Admin Platform
+
+1. Super Admin Login.
+2. Dashboard.
+3. Shop Verification.
+4. Customer Management.
+5. Shop Owner Management.
+6. Platform Configuration.
+7. Bulk & Group Order Monitoring.
+8. Transaction Monitoring.
+9. Commission Management.
+10. Subscription Management.
+11. Reports.
+
+## Additional Deliverables
+
+- Backend REST APIs.
+- MongoDB Database.
+- Payment Gateway Integration.
+- Notification Integration.
+- PDF Invoice Generation.
+- Barcode Scanning.
+- Delivery Management.
+- Testing.
+- Deployment.
+- Technical Documentation.
+
+# 40. FUTURE ENHANCEMENTS
+
+- AI-Based Cake Recommendations.
+- AI Cake Design Suggestions.
+- Online Cake Designer.
+- Personalized Birthday Packages.
+- Loyalty Points.
+- Membership Programs.
+- Gift Cards.
+- Subscription-Based Shop Plans.
+- Delivery Route Optimization.
+- Multi-Branch Shop Management.
+- Advanced Business Analytics.
+- WhatsApp Ordering.
+- Automated Production Planning.
+- Advanced Customer Segmentation.
+
+# 41. PROJECT CONCLUSION
+
+Cake Shop 360 is a comprehensive digital business ecosystem for cake shops, bakeries, confectionery stores, and party supply businesses.
+
+It provides an integrated platform for customer shopping, shop management, online ordering, advance bookings, bulk purchasing, team ordering, home delivery, store pickup, and physical POS billing.
+
+The e-commerce module provides professional product browsing, detailed product information, customization, and checkout facilities.
+
+The bulk ordering module supports large quantity requests, quotation generation, advance payments, and scheduled preparation.
+
+The group ordering module allows multiple customers to collaborate, select products individually, and create consolidated orders with organizer, individual, or split payment options.
+
+The integrated POS and inventory modules connect online and offline sales, helping shop owners manage their entire business from a single platform.
+
+**PROJECT VISION**
+
+One Complete Digital Platform for Cake Shops, Bakeries, Party Supplies, E-Commerce, Bulk Orders, Team Ordering, Home Delivery, and POS Billing.
